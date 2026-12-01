@@ -17,57 +17,67 @@
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Woman%20Technologist.png" width="30" height="30" /> ABOUT ME:
 </h3>
 
-- 💻 Building modern and responsive web applications
-- 🔭 I’m currently working on **React.js, Next.js, MongoDB, TypeScript for web development.**
-- 🧠 Passionate about **problem solving and clean UI/UX**
-- 🌱 Continuously learning and improving my development skills
-- 💬 Ask me about **TypeScript, React, Next.js**
-- 📫 How to reach me **swarnasutradhar89@gmail.com**
+
+### ABOUT ME:
+
+- 💻 Building responsive, scalable, and user-friendly full-stack web applications.
+- 🚀 Experienced in developing projects using **React.js, Next.js, TypeScript, Node.js, Express.js, and MongoDB.**
+- 🛠️ Working with **Better Auth, JWT, REST APIs, Stripe, Tailwind CSS, and shadcn/ui.**
+- 🌟 Built real-world projects like **HireLoop, StudioSpace, SalonBook, and Bazar Dam.**
+- 🧠 Interested in **problem-solving, clean code, UI/UX, and scalable application architecture.**
+- 🌱 Continuously exploring modern web technologies and improving my software development skills.
+- 💬 Ask me about **React.js, Next.js, JavaScript, TypeScript, Node.js, Express.js, and MongoDB.**
+- 📫 Reach me at ** swarnasutradhar89@gmail.com **
+
 
 <br />
 
 <h2>🎯 Professional Objective</h2>
 
+
 <p align="left">
-I am a <strong>Future Full Stack Developer</strong> focused on building modern, scalable, and user-friendly web applications.
+I am a <strong>Full-Stack Web Developer</strong> focused on building modern, scalable, and user-friendly web applications.
 </p>
 
 <p align="left">
-Currently, I am strengthening my skills in <strong>React, TypeScript, Next.js, Node.js, Express.js, and MongoDB</strong> while improving my problem-solving abilities and software development practices.
+I work with <strong>React.js, Next.js, TypeScript, Node.js, Express.js, and MongoDB</strong>, with practical experience in authentication, RESTful APIs, database management, and payment integration. I continuously improve my problem-solving skills and software development practices.
 </p>
 
 <p align="left">
-🎯 <strong>Goal:</strong> Become a professional Full Stack Developer and contribute to impactful software products.
+🎯 <strong>Goal:</strong> Contribute to innovative software projects, deliver reliable solutions that create business value, and grow as a software engineer through collaboration and continuous learning.
 </p>
 
 <br />
 
+
 <h3 align="left">
-  💼 What I'm Learning to Build
+  💼 What I Build
 </h3>
 
-- 🌐 Responsive Web Applications
-- ⚛️ React-based Frontend Applications
-- 📊 Dashboard & Admin Panels
-- 🔐 Authentication Systems
-- 🛒 E-commerce Interfaces
-- 📝 Task Management Applications
-- 🤖 AI-powered Web Applications
-- 🔗 REST API-based Applications
+- 🌐 Responsive & Scalable Web Applications
+- ⚛️ Modern Frontend Applications with React.js & Next.js
+- 📊 Admin Dashboards & Management Systems
+- 🔐 Secure Authentication & Role-Based Access Control
+- 📅 Booking & Appointment Management Systems
+- 💳 Online Payment Integration with Stripe
+- 🔗 RESTful APIs & Backend Services
+- 🗄️ Database Design & Management with MongoDB
+- 💼 Full-Stack Applications with the MERN Stack
 
 <br />
 
-<h3 align="left">
-  🧠 Problem Solving
-</h3>
 
-I regularly practice programming problems to improve my:
+🧩 Problem Solving
 
-- 🧩 Logical thinking
-- 🔍 Problem-solving skills
-- ⚡ JavaScript fundamentals
-- 🔷 TypeScript concepts
-- 🧠 Algorithms & Data Structures
+I regularly practice programming challenges to strengthen my problem-solving abilities and improve my understanding of core programming concepts.
+
+- 🧠 Logical Thinking & Analytical Skills
+- 🔍 Problem-Solving & Critical Thinking
+- ⚡ JavaScript & ES6+ Fundamentals
+- 🔷 TypeScript Concepts
+- 📚 Data Structures & Algorithms
+- 💻 Writing Clean & Efficient Code
+
 
 <br />
 
